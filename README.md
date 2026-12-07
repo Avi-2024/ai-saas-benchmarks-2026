@@ -10,9 +10,10 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (23 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (24 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2026-12-07 | [Client-Side Browser Image Compression vs Cloudinary & Imgix: Saving Storage & Privacy](https://toolvaluelab.com/browser-client-side-image-compression-vs-cloudinary-2026/) | [Summary](guides/browser-client-side-image-compression-vs-cloudinary-2026.md) |
 | 2026-12-06 | [Next.js Static Export vs ISR on Vercel: Cutting Serverless Function Costs by 80%](https://toolvaluelab.com/nextjs-static-export-vs-isr-vercel-bandwidth-2026/) | [Summary](guides/nextjs-static-export-vs-isr-vercel-bandwidth-2026.md) |
 | 2026-12-05 | [Cloudflare R2 vs AWS S3 Egress Costs in 2026: 10TB Monthly Media Math for SaaS Apps](https://toolvaluelab.com/cloudflare-r2-vs-aws-s3-egress-cost-calculator-2026/) | [Summary](guides/cloudflare-r2-vs-aws-s3-egress-cost-calculator-2026.md) |
 | 2026-12-04 | [Cursor .cursorrules vs Windsurf Memories: Enforcing TypeScript Standards in Monorepos](https://toolvaluelab.com/cursor-rules-vs-windsurf-rules-monorepo-guide-2026/) | [Summary](guides/cursor-rules-vs-windsurf-rules-monorepo-guide-2026.md) |
@@ -39,9 +40,10 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## Nexilo Labs — India AI, Cloud & Portal Compliance Guides (11 Guides)
+## Nexilo Labs — India AI, Cloud & Portal Compliance Guides (12 Guides)
 | Date | Full Guide | Summary |
 |---|---|---|
+| 2026-12-07 | [AWS Mumbai (ap-south-1) vs GCP Delhi vs Azure Central India: Cloud Pricing & Latency Benchmarks](https://nexilolabs.com/aws-mumbai-vs-azure-pune-vs-gcp-delhi-latency-pricing-india/) | [Summary](guides/aws-mumbai-vs-azure-pune-vs-gcp-delhi-latency-pricing-india.md) |
 | 2026-12-06 | [NSDL & UTIITSL PAN Card Photo and Signature Dimensions (2026): 300 DPI, 213×213px & File Size Rules](https://nexilolabs.com/nsdl-utiitsl-pan-card-photo-signature-resize-guide-2026/) | [Summary](guides/nsdl-utiitsl-pan-card-photo-signature-resize-guide-2026.md) |
 | 2026-12-05 | [How Indian Startups Claim 18% GST Input Credit on AWS, GCP & SaaS Invoices (Reverse Charge Guide)](https://nexilolabs.com/gst-input-tax-credit-on-aws-openai-saas-invoices-india-2026/) | [Summary](guides/gst-input-tax-credit-on-aws-openai-saas-invoices-india-2026.md) |
 | 2026-12-04 | [DPDP Act Compliance Checklist for Indian SaaS & AI Startups (2026): Consent, Logs & Penalties](https://nexilolabs.com/india-dpdp-act-compliance-checklist-saas-startups-2026/) | [Summary](guides/india-dpdp-act-compliance-checklist-saas-startups-2026.md) |
