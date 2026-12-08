@@ -19,7 +19,7 @@
 
 ## India Access Routes & INR Token Budgeting
 
-Indian engineering organizations can invoke Claude 3.7 Sonnet directly via Anthropic’s Commercial API (billed in USD with international cards + 18% GST) OR deploy inside enterprise clouds on **AWS Bedrock** (Singapore/global cross-region inference) and **Google Cloud Vertex AI**. Compare hybrid reasoning costs closely against [GPT-6.1 Terra ($1/$5)](https://nexilolabs.com/gpt-6-1-terra-api-p
+Indian engineering organizations can invoke Claude 3.7 Sonnet directly via Anthropic’s Commercial API (billed in USD with international cards + 18% GST) OR deploy inside enterprise clouds on **AWS Bedrock** (Singapore/global cross-region inference) and **Google Cloud Vertex AI**. Compare hybrid reasoning costs closely against [Claude 3.7 Sonnet Hybrid Reasoning](https://nexilolabs.com/gpt-6-
 
 ---
 
