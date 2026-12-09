@@ -10,9 +10,10 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (25 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (26 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2026-12-09 | [Resend vs Postmark vs Amazon SES in 2026: Deliverability & Pricing for 100k Transactional Emails](https://toolvaluelab.com/resend-vs-postmark-vs-aws-ses-saas-transactional-email-2026/) | [Summary](guides/resend-vs-postmark-vs-aws-ses-saas-transactional-email-2026.md) |
 | 2026-12-08 | [PostHog vs Plausible vs Umami: GDPR Cookie-Free Analytics Pricing Breakdown (2026)](https://toolvaluelab.com/posthog-vs-plausible-vs-umami-privacy-analytics-2026/) | [Summary](guides/posthog-vs-plausible-vs-umami-privacy-analytics-2026.md) |
 | 2026-12-07 | [Client-Side Browser Image Compression vs Cloudinary & Imgix: Saving Storage & Privacy](https://toolvaluelab.com/browser-client-side-image-compression-vs-cloudinary-2026/) | [Summary](guides/browser-client-side-image-compression-vs-cloudinary-2026.md) |
 | 2026-12-06 | [Next.js Static Export vs ISR on Vercel: Cutting Serverless Function Costs by 80%](https://toolvaluelab.com/nextjs-static-export-vs-isr-vercel-bandwidth-2026/) | [Summary](guides/nextjs-static-export-vs-isr-vercel-bandwidth-2026.md) |
@@ -41,9 +42,10 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## Nexilo Labs — India AI, Cloud & Portal Compliance Guides (13 Guides)
+## Nexilo Labs — India AI, Cloud & Portal Compliance Guides (14 Guides)
 | Date | Full Guide | Summary |
 |---|---|---|
+| 2026-12-09 | [How to Self-Host n8n on an Indian VPS Under ₹500/Month for WhatsApp & Google Sheets Automation](https://nexilolabs.com/self-host-n8n-hostinger-vps-india-whatsapp-automation-2026/) | [Summary](guides/self-host-n8n-hostinger-vps-india-whatsapp-automation-2026.md) |
 | 2026-12-08 | [Razorpay vs Cashfree vs PayU for Indian AI SaaS (2026): MDR Fees, International Cards & Settlements](https://nexilolabs.com/razorpay-vs-cashfree-vs-payu-ai-saas-charges-india-2026/) | [Summary](guides/razorpay-vs-cashfree-vs-payu-ai-saas-charges-india-2026.md) |
 | 2026-12-07 | [AWS Mumbai (ap-south-1) vs GCP Delhi vs Azure Central India: Cloud Pricing & Latency Benchmarks](https://nexilolabs.com/aws-mumbai-vs-azure-pune-vs-gcp-delhi-latency-pricing-india/) | [Summary](guides/aws-mumbai-vs-azure-pune-vs-gcp-delhi-latency-pricing-india.md) |
 | 2026-12-06 | [NSDL & UTIITSL PAN Card Photo and Signature Dimensions (2026): 300 DPI, 213×213px & File Size Rules](https://nexilolabs.com/nsdl-utiitsl-pan-card-photo-signature-resize-guide-2026/) | [Summary](guides/nsdl-utiitsl-pan-card-photo-signature-resize-guide-2026.md) |
