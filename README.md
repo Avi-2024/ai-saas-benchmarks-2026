@@ -2,10 +2,13 @@
 
 Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance checklists, and browser-local developer utilities from **[ToolValueLab](https://toolvaluelab.com/)**, **[ToolValueLab Images](https://images.toolvaluelab.com/)**, and **[Nexilo Labs](https://nexilolabs.com/)**.
 
-## Free Browser-Local Utilities (Zero Server Uploads)
+## Free Browser-Local Utilities (Zero Server Uploads) — [Full Benchmark Table](guides/free-browser-image-tools-2026.md)
 - [Compress Image to Exact KB (20KB / 50KB / 100KB)](https://images.toolvaluelab.com/compress-image/)
-- [Passport Photo Resizer (3.5x4.5cm, 2x2in)](https://images.toolvaluelab.com/passport-photo-resizer/)
-- [Signature Resizer (140x60px, 280x80px)](https://images.toolvaluelab.com/signature-resizer/)
+- [Passport Photo Resizer (3.5x4.5cm, 200x230px, 2x2in)](https://images.toolvaluelab.com/passport-photo-resizer/)
+- [Signature Resizer & Sign Size Converter (140x60px, 10–20 KB)](https://images.toolvaluelab.com/signature-resizer/)
+- [Convert WebP to PNG Transparent](https://images.toolvaluelab.com/webp-to-png/)
+- [PNG to WebP Converter](https://images.toolvaluelab.com/png-to-webp/)
+- [Resize Image Online Free (Custom Pixels & Aspect Lock)](https://images.toolvaluelab.com/resize-image/)
 - [Strip EXIF GPS Metadata](https://images.toolvaluelab.com/remove-exif/)
 
 ---
