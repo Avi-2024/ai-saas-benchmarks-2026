@@ -6,7 +6,7 @@
 
 ---
 
-Software and AI API bills easily reach ₹50,000 to ₹5,00,000+ monthly for growing Indian startups and digital agencies. Without proper GST billing setup across **AWS India (AISPL)**, **Google Cloud**, and US USD APIs like Anthropic or OpenAI, founders silently forfeit **18% Input Tax Credit (ITC)**—or face unexpected Reverse Charge Mechanism (RCM) notices during annual audits.
+Software and AI API bills easily reach ₹50,000 to ₹5,00,000+ monthly for growing Indian startups, SaaS agencies, and bootstrapped product teams. Without proper GST billing setup across **AWS India (AISPL)**, **Google Cloud India**, and foreign USD APIs like OpenAI, Anthropic, or Vercel, founders silently forfeit **18% Input Tax Credit (ITC)**—or face unexpected Reverse Charge Mechanism (RCM) notices during annual tax audits.
 
 ---
 
@@ -18,10 +18,9 @@ Software and AI API bills easily reach ₹50,000 to ₹5,00,000+ monthly for gro
 | Google Cloud India / GCP | Indian Billing Account + GSTIN | Select Business Account profile and upload verified GSTIN to receive monthly ITC-eligible tax invoices |
 | Direct US API Vendors (USD Card Billing) | Foreign OIDAR / Non-Resident Supplier | If supplier charges 18% IGST without collecting B2B GSTIN, ITC may be blocked; valid B2B foreign software import typically requires IGST discharge under RCM before claiming ITC |
 
-## Four Cloud Billing Mistakes to Fix Today
+## Worked Example: ₹1,00,000 Monthly Cloud & AI Bill (B2B vs. Personal Card Cost)
 
-  
-- **Updating GSTIN Before Month-End Invoice Generation:** Adding your 15-digit GSTIN on the 3rd of the following month will not retroactively amend 
+To see why clean GST configuration directly protects startup ru
 
 ---
 

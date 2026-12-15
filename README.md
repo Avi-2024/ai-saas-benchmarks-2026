@@ -2,20 +2,18 @@
 
 Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance checklists, and browser-local developer utilities from **[ToolValueLab](https://toolvaluelab.com/)**, **[ToolValueLab Images](https://images.toolvaluelab.com/)**, and **[Nexilo Labs](https://nexilolabs.com/)**.
 
-## Free Browser-Local Utilities (Zero Server Uploads) — [Full Benchmark Table](guides/free-browser-image-tools-2026.md)
+## Free Browser-Local Utilities (Zero Server Uploads)
 - [Compress Image to Exact KB (20KB / 50KB / 100KB)](https://images.toolvaluelab.com/compress-image/)
-- [Passport Photo Resizer (3.5x4.5cm, 200x230px, 2x2in)](https://images.toolvaluelab.com/passport-photo-resizer/)
-- [Signature Resizer & Sign Size Converter (140x60px, 10–20 KB)](https://images.toolvaluelab.com/signature-resizer/)
-- [Convert WebP to PNG Transparent](https://images.toolvaluelab.com/webp-to-png/)
-- [PNG to WebP Converter](https://images.toolvaluelab.com/png-to-webp/)
-- [Resize Image Online Free (Custom Pixels & Aspect Lock)](https://images.toolvaluelab.com/resize-image/)
+- [Passport Photo Resizer (3.5x4.5cm, 2x2in)](https://images.toolvaluelab.com/passport-photo-resizer/)
+- [Signature Resizer (140x60px, 280x80px)](https://images.toolvaluelab.com/signature-resizer/)
 - [Strip EXIF GPS Metadata](https://images.toolvaluelab.com/remove-exif/)
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (27 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (28 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2026-12-15 | [Sentry vs Axiom vs Better Stack: Real Observability Cost for SaaS Apps (2026)](https://toolvaluelab.com/sentry-vs-axiom-vs-better-stack-nextjs-logging-cost-2026/) | [Summary](guides/sentry-vs-axiom-vs-better-stack-nextjs-logging-cost-2026.md) |
 | 2026-12-14 | [Clerk vs Auth0 vs Better Auth: Next.js Authentication Pricing at 50k MAU (2026)](https://toolvaluelab.com/clerk-vs-auth0-vs-better-auth-nextjs-pricing-2026/) | [Summary](guides/clerk-vs-auth0-vs-better-auth-nextjs-pricing-2026.md) |
 | 2026-12-09 | [Resend vs Postmark vs Amazon SES in 2026: Deliverability & Pricing for 100k Transactional Emails](https://toolvaluelab.com/resend-vs-postmark-vs-aws-ses-saas-transactional-email-2026/) | [Summary](guides/resend-vs-postmark-vs-aws-ses-saas-transactional-email-2026.md) |
 | 2026-12-08 | [PostHog vs Plausible vs Umami: GDPR Cookie-Free Analytics Pricing Breakdown (2026)](https://toolvaluelab.com/posthog-vs-plausible-vs-umami-privacy-analytics-2026/) | [Summary](guides/posthog-vs-plausible-vs-umami-privacy-analytics-2026.md) |
@@ -46,9 +44,10 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## Nexilo Labs — India AI, Cloud & Portal Compliance Guides (15 Guides)
+## Nexilo Labs — India AI, Cloud & Portal Compliance Guides (16 Guides)
 | Date | Full Guide | Summary |
 |---|---|---|
+| 2026-12-15 | [IBPS & SBI PO/Clerk 2026: Photo, Signature & Left Thumb Impression Size Guide (KB & Pixels)](https://nexilolabs.com/ibps-sbi-po-clerk-photo-signature-left-thumb-size-guide-2026/) | [Summary](guides/ibps-sbi-po-clerk-photo-signature-left-thumb-size-guide-2026.md) |
 | 2026-12-14 | [Zoho Books vs TallyPrime vs Vyapar: Best GST Billing Software for Indian SMEs (2026)](https://nexilolabs.com/zoho-books-vs-tallyprime-vs-vyapar-gst-billing-india-2026/) | [Summary](guides/zoho-books-vs-tallyprime-vs-vyapar-gst-billing-india-2026.md) |
 | 2026-12-09 | [How to Self-Host n8n on an Indian VPS Under ₹500/Month for WhatsApp & Google Sheets Automation](https://nexilolabs.com/self-host-n8n-hostinger-vps-india-whatsapp-automation-2026/) | [Summary](guides/self-host-n8n-hostinger-vps-india-whatsapp-automation-2026.md) |
 | 2026-12-08 | [Razorpay vs Cashfree vs PayU for Indian AI SaaS (2026): MDR Fees, International Cards & Settlements](https://nexilolabs.com/razorpay-vs-cashfree-vs-payu-ai-saas-charges-india-2026/) | [Summary](guides/razorpay-vs-cashfree-vs-payu-ai-saas-charges-india-2026.md) |
