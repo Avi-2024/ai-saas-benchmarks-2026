@@ -10,9 +10,10 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (30 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (31 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2026-12-18 | [Playwright vs Cypress in 2026: CI Sharding Speed & Cloud Runner Cost Compared](https://toolvaluelab.com/playwright-vs-cypress-ci-parallel-testing-cost-2026/) | [Summary](guides/playwright-vs-cypress-ci-parallel-testing-cost-2026.md) |
 | 2026-12-17 | [Stripe vs Paddle vs Lemon Squeezy: Global SaaS Tax & Merchant of Record Fees (2026)](https://toolvaluelab.com/stripe-vs-paddle-vs-lemon-squeezy-saas-merchant-fees-2026/) | [Summary](guides/stripe-vs-paddle-vs-lemon-squeezy-saas-merchant-fees-2026.md) |
 | 2026-12-16 | [Upstash Redis vs Self-Hosted Valkey: Edge Rate-Limiting Cost Breakdown (2026)](https://toolvaluelab.com/upstash-redis-vs-valkey-serverless-rate-limiting-cost-2026/) | [Summary](guides/upstash-redis-vs-valkey-serverless-rate-limiting-cost-2026.md) |
 | 2026-12-15 | [Sentry vs Axiom vs Better Stack: Real Observability Cost for SaaS Apps (2026)](https://toolvaluelab.com/sentry-vs-axiom-vs-better-stack-nextjs-logging-cost-2026/) | [Summary](guides/sentry-vs-axiom-vs-better-stack-nextjs-logging-cost-2026.md) |
