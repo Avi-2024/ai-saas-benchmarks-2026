@@ -10,9 +10,11 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (32 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (34 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2026-12-21 | [Turso vs Supabase vs Neon: Serverless Database Pricing & Free Tier Limits (2026)](https://toolvaluelab.com/turso-vs-supabase-vs-neon-serverless-database-pricing-2026/) | [Summary](guides/turso-vs-supabase-vs-neon-serverless-database-pricing-2026.md) |
+| 2026-12-20 | [Linear vs Jira vs Shortcut: Engineering Workflow Speed & Per-Seat Pricing (2026)](https://toolvaluelab.com/linear-vs-jira-vs-shortcut-engineering-team-roi-2026/) | [Summary](guides/linear-vs-jira-vs-shortcut-engineering-team-roi-2026.md) |
 | 2026-12-19 | [Trigger.dev vs Inngest vs BullMQ: Long-Running AI Agent Job Queues (2026)](https://toolvaluelab.com/trigger-dev-vs-inngest-vs-bullmq-background-jobs-2026/) | [Summary](guides/trigger-dev-vs-inngest-vs-bullmq-background-jobs-2026.md) |
 | 2026-12-18 | [Playwright vs Cypress in 2026: CI Sharding Speed & Cloud Runner Cost Compared](https://toolvaluelab.com/playwright-vs-cypress-ci-parallel-testing-cost-2026/) | [Summary](guides/playwright-vs-cypress-ci-parallel-testing-cost-2026.md) |
 | 2026-12-17 | [Stripe vs Paddle vs Lemon Squeezy: Global SaaS Tax & Merchant of Record Fees (2026)](https://toolvaluelab.com/stripe-vs-paddle-vs-lemon-squeezy-saas-merchant-fees-2026/) | [Summary](guides/stripe-vs-paddle-vs-lemon-squeezy-saas-merchant-fees-2026.md) |
