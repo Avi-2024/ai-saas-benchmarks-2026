@@ -10,9 +10,11 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (34 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (36 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2026-12-22 | [Claude Code vs OpenAI Codex vs Cursor Pricing: Best AI Coding Stack (2026)](https://toolvaluelab.com/claude-code-vs-openai-codex-vs-cursor-pricing-2026/) | [Summary](guides/claude-code-vs-openai-codex-vs-cursor-pricing-2026.md) |
+| 2026-12-21 | [Top AI Tools for Small E-Commerce Businesses & Stores (2026): Pricing & ROI](https://toolvaluelab.com/best-ai-tools-for-small-ecommerce-businesses-2026/) | [Summary](guides/best-ai-tools-for-small-ecommerce-businesses-2026.md) |
 | 2026-12-21 | [Turso vs Supabase vs Neon: Serverless Database Pricing & Free Tier Limits (2026)](https://toolvaluelab.com/turso-vs-supabase-vs-neon-serverless-database-pricing-2026/) | [Summary](guides/turso-vs-supabase-vs-neon-serverless-database-pricing-2026.md) |
 | 2026-12-20 | [Linear vs Jira vs Shortcut: Engineering Workflow Speed & Per-Seat Pricing (2026)](https://toolvaluelab.com/linear-vs-jira-vs-shortcut-engineering-team-roi-2026/) | [Summary](guides/linear-vs-jira-vs-shortcut-engineering-team-roi-2026.md) |
 | 2026-12-19 | [Trigger.dev vs Inngest vs BullMQ: Long-Running AI Agent Job Queues (2026)](https://toolvaluelab.com/trigger-dev-vs-inngest-vs-bullmq-background-jobs-2026/) | [Summary](guides/trigger-dev-vs-inngest-vs-bullmq-background-jobs-2026.md) |
