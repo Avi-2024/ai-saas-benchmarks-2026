@@ -10,9 +10,10 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (37 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (38 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2026-12-24 | [Resend vs Postmark vs SendGrid vs AWS SES (2026): Transactional Email Pricing & Deliverability](https://toolvaluelab.com/resend-vs-postmark-vs-sendgrid-pricing-2026/) | [Summary](guides/resend-vs-postmark-vs-sendgrid-pricing-2026.md) |
 | 2026-12-23 | [Vercel vs Cloudflare Workers & Pages: Next.js Hosting Cost & Free Tier (2026)](https://toolvaluelab.com/vercel-vs-cloudflare-workers-pages-nextjs-hosting-cost-2026/) | [Summary](guides/vercel-vs-cloudflare-workers-pages-nextjs-hosting-cost-2026.md) |
 | 2026-12-22 | [Claude Code vs OpenAI Codex vs Cursor Pricing: Best AI Coding Stack (2026)](https://toolvaluelab.com/claude-code-vs-openai-codex-vs-cursor-pricing-2026/) | [Summary](guides/claude-code-vs-openai-codex-vs-cursor-pricing-2026.md) |
 | 2026-12-21 | [Top AI Tools for Small E-Commerce Businesses & Stores (2026): Pricing & ROI](https://toolvaluelab.com/best-ai-tools-for-small-ecommerce-businesses-2026/) | [Summary](guides/best-ai-tools-for-small-ecommerce-businesses-2026.md) |
