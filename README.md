@@ -10,9 +10,14 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (38 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (43 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2026-12-28 | [Imgix vs Cloudinary (2026): Image CDN Pricing, Bandwidth & Client-Side Alternatives](https://toolvaluelab.com/imgix-vs-cloudinary-image-cdn-pricing-comparison-2026/) | [Summary](guides/imgix-vs-cloudinary-image-cdn-pricing-comparison-2026.md) |
+| 2026-12-27 | [Coolify vs Vercel (2026): Self-Hosted Next.js Cost Math vs Managed Edge PaaS](https://toolvaluelab.com/coolify-vs-vercel-self-hosted-nextjs-cost-2026/) | [Summary](guides/coolify-vs-vercel-self-hosted-nextjs-cost-2026.md) |
+| 2026-12-26 | [AI Marketing Automation for Small Businesses (2026): HubSpot vs ActiveCampaign vs Brevo](https://toolvaluelab.com/ai-marketing-automation-small-businesses-2026/) | [Summary](guides/ai-marketing-automation-small-businesses-2026.md) |
+| 2026-12-26 | [Best AI Tools for Cross-Border E-Commerce (2026): Duties, Localization & Checkout](https://toolvaluelab.com/best-ai-tools-cross-border-ecommerce-2026/) | [Summary](guides/best-ai-tools-cross-border-ecommerce-2026.md) |
+| 2026-12-25 | [n8n vs Zapier vs Make vs Relay.app (2026): AI Workflow Automation Cost & Fit](https://toolvaluelab.com/n8n-vs-zapier-vs-make-relay-ai-workflow-2026/) | [Summary](guides/n8n-vs-zapier-vs-make-relay-ai-workflow-2026.md) |
 | 2026-12-24 | [Resend vs Postmark vs SendGrid vs AWS SES (2026): Transactional Email Pricing & Deliverability](https://toolvaluelab.com/resend-vs-postmark-vs-sendgrid-pricing-2026/) | [Summary](guides/resend-vs-postmark-vs-sendgrid-pricing-2026.md) |
 | 2026-12-23 | [Vercel vs Cloudflare Workers & Pages: Next.js Hosting Cost & Free Tier (2026)](https://toolvaluelab.com/vercel-vs-cloudflare-workers-pages-nextjs-hosting-cost-2026/) | [Summary](guides/vercel-vs-cloudflare-workers-pages-nextjs-hosting-cost-2026.md) |
 | 2026-12-22 | [Claude Code vs OpenAI Codex vs Cursor Pricing: Best AI Coding Stack (2026)](https://toolvaluelab.com/claude-code-vs-openai-codex-vs-cursor-pricing-2026/) | [Summary](guides/claude-code-vs-openai-codex-vs-cursor-pricing-2026.md) |
