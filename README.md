@@ -10,9 +10,11 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (44 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (46 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2026-12-31 | [How to Measure Microsoft Copilot ROI & Daily Active Usage (2026)](https://toolvaluelab.com/how-to-measure-microsoft-copilot-roi-active-usage-2026/) | [Summary](guides/how-to-measure-microsoft-copilot-roi-active-usage-2026.md) |
+| 2026-12-30 | [Clerk vs Auth0 for JavaScript & Next.js SaaS (2026): Pricing, DX & Lock-In](https://toolvaluelab.com/clerk-vs-auth0-javascript-saas-authentication-2026/) | [Summary](guides/clerk-vs-auth0-javascript-saas-authentication-2026.md) |
 | 2026-12-29 | [Best AI Tools for B2B E-Commerce & Revenue Growth (2026)](https://toolvaluelab.com/best-ai-tools-b2b-ecommerce-revenue-growth-2026/) | [Summary](guides/best-ai-tools-b2b-ecommerce-revenue-growth-2026.md) |
 | 2026-12-28 | [Imgix vs Cloudinary (2026): Image CDN Pricing, Bandwidth & Client-Side Alternatives](https://toolvaluelab.com/imgix-vs-cloudinary-image-cdn-pricing-comparison-2026/) | [Summary](guides/imgix-vs-cloudinary-image-cdn-pricing-comparison-2026.md) |
 | 2026-12-27 | [Coolify vs Vercel (2026): Self-Hosted Next.js Cost Math vs Managed Edge PaaS](https://toolvaluelab.com/coolify-vs-vercel-self-hosted-nextjs-cost-2026/) | [Summary](guides/coolify-vs-vercel-self-hosted-nextjs-cost-2026.md) |
