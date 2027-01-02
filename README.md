@@ -10,9 +10,11 @@ Curated cost breakdowns, cloud egress/vector TCO models, Indian AI compliance ch
 
 ---
 
-## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (46 Guides)
+## ToolValueLab — SaaS, AI & Cloud Cost Benchmarks (48 Guides)
 | Date | Full Benchmark | Summary |
 |---|---|---|
+| 2027-01-02 | [Plausible vs Umami (2026): Cookieless Speed, GSC Sync & Self-Hosting Cost](https://toolvaluelab.com/plausible-vs-umami-self-hosted-analytics-2026/) | [Summary](guides/plausible-vs-umami-self-hosted-analytics-2026.md) |
+| 2027-01-01 | [Pipedrive vs HubSpot vs Zoho CRM for Agencies & Client Management (2026)](https://toolvaluelab.com/pipedrive-vs-hubspot-vs-zoho-crm-client-delivery-2026/) | [Summary](guides/pipedrive-vs-hubspot-vs-zoho-crm-client-delivery-2026.md) |
 | 2026-12-31 | [How to Measure Microsoft Copilot ROI & Daily Active Usage (2026)](https://toolvaluelab.com/how-to-measure-microsoft-copilot-roi-active-usage-2026/) | [Summary](guides/how-to-measure-microsoft-copilot-roi-active-usage-2026.md) |
 | 2026-12-30 | [Clerk vs Auth0 for JavaScript & Next.js SaaS (2026): Pricing, DX & Lock-In](https://toolvaluelab.com/clerk-vs-auth0-javascript-saas-authentication-2026/) | [Summary](guides/clerk-vs-auth0-javascript-saas-authentication-2026.md) |
 | 2026-12-29 | [Best AI Tools for B2B E-Commerce & Revenue Growth (2026)](https://toolvaluelab.com/best-ai-tools-b2b-ecommerce-revenue-growth-2026/) | [Summary](guides/best-ai-tools-b2b-ecommerce-revenue-growth-2026.md) |
